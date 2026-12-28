@@ -1,0 +1,13 @@
+.pr-width{
+    width: 220px;
+    height: 220px;
+    margin-left: 50px;
+    margin-top: 60px;
+}
+
+.btn{
+    width: 70px;
+    height: 70px;
+    background-color: rgb(161, 127, 194);
+    /* color: blue; */
+}
